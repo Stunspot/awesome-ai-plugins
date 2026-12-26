@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
-  "last_updated": "2026-12-24",
-  "total": 2612,
+  "last_updated": "2026-12-26",
+  "total": 2619,
   "platforms": [
     "codex",
     "grok",
@@ -10740,6 +10740,21 @@
       ]
     },
     {
+      "name": "DESIGN:OS Brand",
+      "url": "https://github.com/jangtrinh/design-os-brand",
+      "owner": "jangtrinh",
+      "repo": "design-os-brand",
+      "description": "Agent skill `es-brand-identity`, CLI and local MCP server that take a brand brief to a logo, a label and a box and check them for print, Vietnamese type and food labels, packaged for Claude Code, Codex, Gemini CLI and Grok Build; free and source-available (PolyForm Shield 1.0.0), nothing sold",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/jangtrinh/design-os-brand#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "devops-mock-interview",
       "url": "https://github.com/georgesmomo/devops-mock-interview",
       "owner": "georgesmomo",
@@ -17392,6 +17407,21 @@
       ]
     },
     {
+      "name": "halthook",
+      "url": "https://github.com/DLAte-1201/halthook",
+      "owner": "DLAte-1201",
+      "repo": "halthook",
+      "description": "Claude Code hooks that deny deletes git cannot undo, deny reading .env files and private keys, and send back replies that claim passing tests when nothing ran",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/DLAte-1201/halthook/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "handoff",
       "url": "https://github.com/Navi-20/handoff-claude-plugin",
       "owner": "Navi-20",
@@ -17617,6 +17647,21 @@
       "source": "awesome-ai-plugins",
       "commercial_candidate": false,
       "install_url": "https://raw.githubusercontent.com/Cleveland-RD/hivehouse/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
+      "name": "Hivemind",
+      "url": "https://github.com/TheSaltisHere/Hivemind",
+      "owner": "TheSaltisHere",
+      "repo": "Hivemind",
+      "description": "Pixel pet that acts out what Claude Code is doing, with a live agent dashboard and a GitHub-style look",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/TheSaltisHere/Hivemind/HEAD/.claude-plugin/plugin.json",
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
@@ -20905,8 +20950,12 @@
       "description": "A collection of 234 Claude Code skills installable as a plugin marketplace, covering memory, verification gates, retrospectives, and session handoff workflows",
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
-      "installation_url": "https://github.com/tonydzi/second-brain-starter-kit#readme",
-      "commercial_candidate": false
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/tonydzi/second-brain-starter-kit/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
     },
     {
       "name": "security-mcp",
@@ -24737,8 +24786,12 @@
       "description": "Cloud or self-hosted knowledge workspace with MCP tools for hybrid search, GraphRAG, and document management",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
-      "installation_url": "https://github.com/HiAi-gg/docsmint#readme",
-      "commercial_candidate": false
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/HiAi-gg/docsmint/HEAD/plugins/claude/docsmint/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
     },
     {
       "name": "DomainSense",
@@ -30469,6 +30522,21 @@
       ]
     },
     {
+      "name": "NeuLume OCR",
+      "url": "https://github.com/neulume/neulume-ocr-mcp",
+      "owner": "neulume",
+      "repo": "neulume-ocr-mcp",
+      "description": "MCP server: Local stdio MCP server (uvx neulume-ocr-mcp) and 7 Agent Skills for video hard-subtitle OCR (SRT/WebVTT, timestamp search) and batch image OCR (up to 1,000 files, JSONL/XLSX export)",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/neulume/neulume-ocr-mcp#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "NeverApply",
       "url": "https://github.com/kasovy/neverapply-mcp",
       "owner": "kasovy",
@@ -31741,6 +31809,21 @@
       "platform": "codex",
       "ecosystems": [
         "codex"
+      ]
+    },
+    {
+      "name": "Runmap",
+      "url": "https://github.com/bikingnetwork/runmap-mcp",
+      "owner": "bikingnetwork",
+      "repo": "runmap-mcp",
+      "description": "MCP server: Running route planner with a live map in the chat, loops by distance or time, splits for a target time, water on the way, and GPX and FIT files",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/bikingnetwork/runmap-mcp#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
       ]
     },
     {
@@ -36868,6 +36951,20 @@
       ]
     },
     {
+      "name": "dsh-security-pack",
+      "url": "https://github.com/PerryLink/dsh-security-pack",
+      "owner": "PerryLink",
+      "repo": "dsh-security-pack",
+      "description": "Security-audit skill pack with eight bilingual skills and a pre-install plugin_vet supply-chain gate for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-session-sync",
       "url": "https://github.com/PerryLink/dsh-session-sync",
       "owner": "PerryLink",
@@ -37510,6 +37607,21 @@
       "source": "awesome-ai-plugins",
       "platform": "opencode",
       "installation_url": "https://github.com/dhaern/better-opencode-tools#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "opencode"
+      ]
+    },
+    {
+      "name": "Context Panel",
+      "url": "https://github.com/tazmen3/opencode-context-panel",
+      "owner": "tazmen3",
+      "repo": "opencode-context-panel",
+      "description": "See what fills your OpenCode context, set the auto-compaction threshold, and check real model speed",
+      "category": "OpenCode Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "opencode",
+      "installation_url": "https://github.com/tazmen3/opencode-context-panel#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "opencode"
